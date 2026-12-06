@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T11:50:17.479151+01:00",
+  "generatedAt": "2026-12-06T12:00:16.874130+01:00",
   "timezone": "Europe/Prague",
   "dataRange": {
     "firstRecordAt": "2025-03-24T05:00:00+01:00",
-    "lastRecordAt": "2026-12-06T11:00:00+01:00"
+    "lastRecordAt": "2026-12-06T12:00:00+01:00"
   },
   "poolName": "Kraví Hora (vnitřní)",
   "availableWeekIds": [
@@ -91810,7 +91810,7 @@
         },
         "Sunday": {
           "maxDayValues": {
-            "utilizationRate": 33
+            "utilizationRate": 39
           },
           "hours": {
             "9": {
@@ -91852,23 +91852,23 @@
               "utilizationRate": 33,
               "remainingCapacity": 90
             },
-            "8": {
-              "day": "Sunday",
-              "hour": 8,
-              "date": "2026-12-06T08:00:00+01:00",
-              "minOccupancy": null,
-              "maxOccupancy": null,
-              "averageOccupancy": null,
-              "maximumCapacity": 135,
-              "totalLanes": 6,
-              "openLanes": 6,
-              "utilizationRate": null,
-              "remainingCapacity": null
-            },
             "12": {
               "day": "Sunday",
               "hour": 12,
               "date": "2026-12-06T12:00:00+01:00",
+              "minOccupancy": 52,
+              "maxOccupancy": 52,
+              "averageOccupancy": 52,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": 39,
+              "remainingCapacity": 83
+            },
+            "8": {
+              "day": "Sunday",
+              "hour": 8,
+              "date": "2026-12-06T08:00:00+01:00",
               "minOccupancy": null,
               "maxOccupancy": null,
               "averageOccupancy": null,
