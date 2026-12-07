@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:00:10.565061+01:00",
+  "generatedAt": "2026-12-07T11:55:15.862181+01:00",
   "timezone": "Europe/Prague",
   "dataRange": {
     "firstRecordAt": "2025-03-24T05:00:00+01:00",
-    "lastRecordAt": "2026-12-07T09:00:00+01:00"
+    "lastRecordAt": "2026-12-07T11:00:00+01:00"
   },
   "poolName": "Kraví Hora (vnitřní)",
   "availableWeekIds": [
@@ -91955,32 +91955,6 @@
               "openLanes": 6,
               "utilizationRate": 44,
               "remainingCapacity": 75
-            },
-            "8": {
-              "day": "Sunday",
-              "hour": 8,
-              "date": "2026-12-06T08:00:00+01:00",
-              "minOccupancy": null,
-              "maxOccupancy": null,
-              "averageOccupancy": null,
-              "maximumCapacity": 135,
-              "totalLanes": 6,
-              "openLanes": 6,
-              "utilizationRate": null,
-              "remainingCapacity": null
-            },
-            "20": {
-              "day": "Sunday",
-              "hour": 20,
-              "date": "2026-12-06T20:00:00+01:00",
-              "minOccupancy": null,
-              "maxOccupancy": null,
-              "averageOccupancy": null,
-              "maximumCapacity": 135,
-              "totalLanes": 6,
-              "openLanes": 6,
-              "utilizationRate": null,
-              "remainingCapacity": null
             }
           }
         }
@@ -92035,6 +92009,19 @@
               "utilizationRate": 24,
               "remainingCapacity": 102
             },
+            "11": {
+              "day": "Monday",
+              "hour": 11,
+              "date": "2026-12-07T11:00:00+01:00",
+              "minOccupancy": 19,
+              "maxOccupancy": 19,
+              "averageOccupancy": 19,
+              "maximumCapacity": 112,
+              "totalLanes": 6,
+              "openLanes": 5,
+              "utilizationRate": 17,
+              "remainingCapacity": 93
+            },
             "6": {
               "day": "Monday",
               "hour": 6,
@@ -92058,19 +92045,6 @@
               "maximumCapacity": 45,
               "totalLanes": 6,
               "openLanes": 2,
-              "utilizationRate": null,
-              "remainingCapacity": null
-            },
-            "11": {
-              "day": "Monday",
-              "hour": 11,
-              "date": "2026-12-07T11:00:00+01:00",
-              "minOccupancy": null,
-              "maxOccupancy": null,
-              "averageOccupancy": null,
-              "maximumCapacity": 112,
-              "totalLanes": 6,
-              "openLanes": 5,
               "utilizationRate": null,
               "remainingCapacity": null
             },
@@ -92231,9 +92205,9 @@
               "minOccupancy": null,
               "maxOccupancy": null,
               "averageOccupancy": null,
-              "maximumCapacity": 67,
+              "maximumCapacity": 90,
               "totalLanes": 6,
-              "openLanes": 3,
+              "openLanes": 4,
               "utilizationRate": null,
               "remainingCapacity": null
             },
@@ -92446,9 +92420,9 @@
               "minOccupancy": null,
               "maxOccupancy": null,
               "averageOccupancy": null,
-              "maximumCapacity": 112,
+              "maximumCapacity": 90,
               "totalLanes": 6,
-              "openLanes": 5,
+              "openLanes": 4,
               "utilizationRate": null,
               "remainingCapacity": null
             },
@@ -93231,6 +93205,182 @@
               "day": "Saturday",
               "hour": 20,
               "date": "2026-12-12T20:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            }
+          }
+        },
+        "Sunday": {
+          "maxDayValues": {
+            "utilizationRate": null
+          },
+          "hours": {
+            "8": {
+              "day": "Sunday",
+              "hour": 8,
+              "date": "2026-12-13T08:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "9": {
+              "day": "Sunday",
+              "hour": 9,
+              "date": "2026-12-13T09:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "10": {
+              "day": "Sunday",
+              "hour": 10,
+              "date": "2026-12-13T10:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "11": {
+              "day": "Sunday",
+              "hour": 11,
+              "date": "2026-12-13T11:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "12": {
+              "day": "Sunday",
+              "hour": 12,
+              "date": "2026-12-13T12:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "13": {
+              "day": "Sunday",
+              "hour": 13,
+              "date": "2026-12-13T13:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "14": {
+              "day": "Sunday",
+              "hour": 14,
+              "date": "2026-12-13T14:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "15": {
+              "day": "Sunday",
+              "hour": 15,
+              "date": "2026-12-13T15:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "16": {
+              "day": "Sunday",
+              "hour": 16,
+              "date": "2026-12-13T16:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "17": {
+              "day": "Sunday",
+              "hour": 17,
+              "date": "2026-12-13T17:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "18": {
+              "day": "Sunday",
+              "hour": 18,
+              "date": "2026-12-13T18:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "19": {
+              "day": "Sunday",
+              "hour": 19,
+              "date": "2026-12-13T19:00:00+01:00",
+              "minOccupancy": null,
+              "maxOccupancy": null,
+              "averageOccupancy": null,
+              "maximumCapacity": 135,
+              "totalLanes": 6,
+              "openLanes": 6,
+              "utilizationRate": null,
+              "remainingCapacity": null
+            },
+            "20": {
+              "day": "Sunday",
+              "hour": 20,
+              "date": "2026-12-13T20:00:00+01:00",
               "minOccupancy": null,
               "maxOccupancy": null,
               "averageOccupancy": null,
