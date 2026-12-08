@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:50:10.688252+01:00",
+  "generatedAt": "2026-12-08T16:00:11.259763+01:00",
   "timezone": "Europe/Prague",
   "dataRange": {
     "firstRecordAt": "2025-03-24T05:00:00+01:00",
-    "lastRecordAt": "2026-12-08T15:00:00+01:00"
+    "lastRecordAt": "2026-12-08T16:00:00+01:00"
   },
   "poolName": "Kraví Hora (vnitřní)",
   "availableWeekIds": [
@@ -91963,7 +91963,7 @@
     },
     "2026-12-07": {
       "maxWeekValues": {
-        "utilizationRate": 109
+        "utilizationRate": 182
       },
       "days": {
         "Monday": {
@@ -92027,7 +92027,7 @@
         },
         "Tuesday": {
           "maxDayValues": {
-            "utilizationRate": 109
+            "utilizationRate": 182
           },
           "hours": {
             "9": {
@@ -92121,6 +92121,19 @@
               "utilizationRate": 109,
               "remainingCapacity": 0
             },
+            "16": {
+              "day": "Tuesday",
+              "hour": 16,
+              "date": "2026-12-08T16:00:00+01:00",
+              "minOccupancy": 82,
+              "maxOccupancy": 82,
+              "averageOccupancy": 82,
+              "maximumCapacity": 45,
+              "totalLanes": 6,
+              "openLanes": 2,
+              "utilizationRate": 182,
+              "remainingCapacity": 0
+            },
             "6": {
               "day": "Tuesday",
               "hour": 6,
@@ -92157,19 +92170,6 @@
               "maximumCapacity": 90,
               "totalLanes": 6,
               "openLanes": 4,
-              "utilizationRate": null,
-              "remainingCapacity": null
-            },
-            "16": {
-              "day": "Tuesday",
-              "hour": 16,
-              "date": "2026-12-08T16:00:00+01:00",
-              "minOccupancy": null,
-              "maxOccupancy": null,
-              "averageOccupancy": null,
-              "maximumCapacity": 45,
-              "totalLanes": 6,
-              "openLanes": 2,
               "utilizationRate": null,
               "remainingCapacity": null
             },
