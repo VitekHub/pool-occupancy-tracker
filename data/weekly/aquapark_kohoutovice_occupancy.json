@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T06:01:03.108800+01:00",
+  "generatedAt": "2026-12-10T07:10:13.323641+01:00",
   "timezone": "Europe/Prague",
   "dataRange": {
     "firstRecordAt": "2025-06-23T06:00:00+02:00",
-    "lastRecordAt": "2026-12-10T06:00:00+01:00"
+    "lastRecordAt": "2026-12-10T07:00:00+01:00"
   },
   "poolName": "Aquapark Kohoutovice",
   "availableWeekIds": [
@@ -93589,7 +93589,7 @@
         },
         "Thursday": {
           "maxDayValues": {
-            "utilizationRate": 0
+            "utilizationRate": 10
           },
           "hours": {
             "6": {
@@ -93604,6 +93604,19 @@
               "openLanes": null,
               "utilizationRate": 0,
               "remainingCapacity": 298
+            },
+            "7": {
+              "day": "Thursday",
+              "hour": 7,
+              "date": "2026-12-10T07:00:00+01:00",
+              "minOccupancy": 30,
+              "maxOccupancy": 30,
+              "averageOccupancy": 30,
+              "maximumCapacity": 298,
+              "totalLanes": null,
+              "openLanes": null,
+              "utilizationRate": 10,
+              "remainingCapacity": 268
             }
           }
         }
