@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T14:53:56.486558+01:00",
+  "generatedAt": "2026-12-13T15:03:56.622090+01:00",
   "timezone": "Europe/Prague",
   "dataRange": {
     "firstRecordAt": "2025-06-23T06:00:00+02:00",
-    "lastRecordAt": "2026-12-13T14:00:00+01:00"
+    "lastRecordAt": "2026-12-13T15:00:00+01:00"
   },
   "poolName": "Aquapark Kohoutovice",
   "currentOccupancy": {
-    "occupancy": 92,
-    "time": "14:53",
-    "timestamp": "2026-12-13T14:53:00+01:00",
-    "currentUtilizationRate": 31,
-    "averageUtilizationRate": 46,
+    "occupancy": 98,
+    "time": "15:03",
+    "timestamp": "2026-12-13T15:03:00+01:00",
+    "currentUtilizationRate": 33,
+    "averageUtilizationRate": 55,
     "maximumCapacity": 298,
     "totalLanes": null,
     "openLanes": null
@@ -21,7 +21,7 @@
     "maxOverallValues": {
       "averageUtilizationRate": 56,
       "weightedAverageUtilizationRate": 56,
-      "medianUtilizationRate": 56
+      "medianUtilizationRate": 55
     },
     "days": {
       "Monday": {
@@ -557,7 +557,7 @@
         "maxDayValues": {
           "averageUtilizationRate": 56,
           "weightedAverageUtilizationRate": 56,
-          "medianUtilizationRate": 56
+          "medianUtilizationRate": 55
         },
         "hours": {
           "8": {
@@ -598,7 +598,7 @@
           "15": {
             "averageUtilizationRate": 55,
             "weightedAverageUtilizationRate": 55,
-            "medianUtilizationRate": 56
+            "medianUtilizationRate": 55
           },
           "16": {
             "averageUtilizationRate": 56,
