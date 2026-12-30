@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T10:20:39.365704+01:00",
+  "generatedAt": "2026-12-30T10:30:40.609950+01:00",
   "timezone": "Europe/Prague",
   "dataRange": {
     "firstRecordAt": "2025-06-23T06:00:00+02:00",
@@ -97159,7 +97159,7 @@
         },
         "Wednesday": {
           "maxDayValues": {
-            "utilizationRate": 40
+            "utilizationRate": 42
           },
           "hours": {
             "7": {
@@ -97206,13 +97206,13 @@
               "hour": 10,
               "date": "2026-12-30T10:00:00+01:00",
               "minOccupancy": 107,
-              "maxOccupancy": 132,
-              "averageOccupancy": 120,
+              "maxOccupancy": 136,
+              "averageOccupancy": 124,
               "maximumCapacity": 298,
               "totalLanes": null,
               "openLanes": null,
-              "utilizationRate": 40,
-              "remainingCapacity": 178
+              "utilizationRate": 42,
+              "remainingCapacity": 174
             }
           }
         }
