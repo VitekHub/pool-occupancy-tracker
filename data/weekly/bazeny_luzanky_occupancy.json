@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:50:09.569995+01:00",
+  "generatedAt": "2027-01-01T17:00:07.298566+01:00",
   "timezone": "Europe/Prague",
   "dataRange": {
     "firstRecordAt": "2025-06-23T06:00:00+02:00",
-    "lastRecordAt": "2027-01-01T16:00:00+01:00"
+    "lastRecordAt": "2027-01-01T17:00:00+01:00"
   },
   "poolName": "Bazény Lužánky",
   "availableWeekIds": [
@@ -104713,7 +104713,7 @@
         },
         "Friday": {
           "maxDayValues": {
-            "utilizationRate": 17
+            "utilizationRate": 18
           },
           "hours": {
             "10": {
@@ -104806,6 +104806,19 @@
               "openLanes": null,
               "utilizationRate": 17,
               "remainingCapacity": 526
+            },
+            "17": {
+              "day": "Friday",
+              "hour": 17,
+              "date": "2027-01-01T17:00:00+01:00",
+              "minOccupancy": 112,
+              "maxOccupancy": 112,
+              "averageOccupancy": 112,
+              "maximumCapacity": 634,
+              "totalLanes": null,
+              "openLanes": null,
+              "utilizationRate": 18,
+              "remainingCapacity": 522
             }
           }
         }
